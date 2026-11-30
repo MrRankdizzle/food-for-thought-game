@@ -26,7 +26,7 @@ Every question has a plain-language explanation and source links. Scientific stu
 
 ## Controls
 
-Board: mouse/touch selects adjacent tiles; Tab or arrow keys navigate tiles; Enter or Space selects. Sorting supports dragging or tap-to-select/place. Ordering has keyboard-accessible move buttons. Numeric activities have range controls, adjustment buttons and typed input. The clock also supports direct pointer dragging and arrow keys. Reduced-motion preferences are respected. Full browser accessibility testing remains pending.
+Board: mouse/touch selects adjacent tiles; Tab or arrow keys navigate tiles; Enter or Space selects. Sorting supports dragging or tap-to-select/place. Ordering has keyboard-accessible move buttons. Numeric activities have range controls, adjustment buttons and typed input. The clock also supports direct pointer dragging and arrow keys. Animations always play; the device's reduce-motion flag is ignored on purpose, because many school computers have it on. Full browser accessibility testing remains pending.
 
 ## Publish through GitHub and Vercel
 
